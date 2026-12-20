@@ -1,0 +1,8 @@
+services:
+  - type: web
+    name: nova-x-messenger
+    env: docker
+    plan: free
+    envVars:
+      - key: NOVA_HOSTED
+        value: "1"
